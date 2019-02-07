@@ -1,5 +1,3 @@
-# Loupe Agent Wiki #
-
 This wiki covers information useful for developers looking to contribute to the Loupe.Agent
 project, extending Loupe's telemetry capabilities.
 
